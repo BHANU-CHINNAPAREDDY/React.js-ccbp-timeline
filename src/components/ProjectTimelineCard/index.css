@@ -1,0 +1,75 @@
+.project-container {
+  font-family: 'Roboto';
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.project-img {
+  align-self: center;
+  width: 100%;
+  margin-bottom: 5px;
+}
+.project-title-container {
+  color: #171f46;
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 768px) {
+  .project-title-container {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    column-gap: 10px;
+  }
+}
+.project-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0px;
+  margin-bottom: 5px;
+}
+
+.project-duration-container {
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+}
+.calender-icon {
+  width: 15px;
+  height: 15px;
+}
+.project-duration {
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0px;
+}
+.project-description {
+  font-size: 16px;
+  color: #1e293b;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+.project-url {
+  text-decoration: none;
+  font-size: 16px;
+}
+
+@media (min-width: 768px) {
+  .project-title {
+    font-size: 28px;
+  }
+  .calender-icon {
+    height: 18px;
+    width: 18px;
+  }
+  .project-duration {
+    font-size: 18px;
+  }
+  .project-description {
+    font-size: 18px;
+  }
+  .project-url {
+    font-size: 18px;
+  }
+}
